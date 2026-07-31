@@ -1,5 +1,22 @@
 # caap-reference
 
+## Cite This Work
+
+Saxena, D. (2026). CAAP: Extending CAP-Inspired Architectural Reasoning
+to Accountable AI. Zenodo. https://doi.org/10.5281/zenodo.21715614
+
+BibTeX:
+```bibtex
+@misc{saxena2026caap,
+  author    = {Saxena, Diwesh},
+  title     = {CAAP: Extending CAP-Inspired Architectural Reasoning to Accountable AI},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.21715614},
+  url       = {https://doi.org/10.5281/zenodo.21715614}
+}
+```
+
 > ## ⚠️ Disclaimer — read this first
 >
 > This repository demonstrates the **CAAP accountability architecture** using a simulated
@@ -159,6 +176,5 @@ Includes dedicated compliance tests per Acc property (`tests/caap_compliance/`),
 
 ## Citation
 
-If you use this specification or reference implementation in academic work, please cite the CAAP
-paper (citation to be added on publication) and reference [`caap-spec`](../caap-spec) for the formal
-specification.
+If you use this reference implementation in academic work, please cite the CAAP paper (see "Cite
+This Work" above) and reference [`caap-spec`](../caap-spec) for the formal specification.
