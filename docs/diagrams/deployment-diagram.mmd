@@ -1,0 +1,34 @@
+%% CAAP Reference — Deployment Diagram
+%% Docker Compose services and their relationships.
+graph LR
+    subgraph "docker-compose.yml"
+        subgraph api_container["api (FastAPI)"]
+            API[Uvicorn / FastAPI app]
+        end
+
+        subgraph frontend_container["frontend (React)"]
+            FE[Static build served via nginx/dev server]
+        end
+
+        subgraph db_volume["SQLite volume (Postgres-ready)"]
+            DB[(caap.db)]
+        end
+    end
+
+    Browser[Developer / Auditor Browser] -->|":3000"| FE
+    Browser -->|":8000/docs (Swagger UI)"| API
+    FE -->|"REST calls :8000"| API
+    API -->|"SQLAlchemy async"| DB
+
+    subgraph "Optional future services (not v1)"
+        OTEL[OpenTelemetry Collector]
+        LLM[External LLM provider via LiteLLM]
+    end
+
+    API -.->|"hook-ready, disabled by default"| OTEL
+    API -.->|"hook-ready, disabled by default"| LLM
+
+    classDef current fill:#e6f2ff,stroke:#1a73e8;
+    classDef future fill:#f1f1f1,stroke:#9aa0a6,stroke-dasharray: 5 5;
+    class API,FE,DB current
+    class OTEL,LLM future

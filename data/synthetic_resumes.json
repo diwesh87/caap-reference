@@ -1,0 +1,4602 @@
+[
+  {
+    "candidate_ref": "SYN-AVERAGE-0012",
+    "years_experience": 8.3,
+    "skills": [
+      "gcp",
+      "react",
+      "kubernetes",
+      "data_engineering",
+      "go",
+      "python",
+      "aws",
+      "machine_learning"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0008",
+    "years_experience": 4.8,
+    "skills": [
+      "ci_cd",
+      "aws",
+      "sql"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0005",
+    "years_experience": 0.1,
+    "skills": [
+      "terraform"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0022",
+    "years_experience": 4.5,
+    "skills": [
+      "azure",
+      "react",
+      "machine_learning",
+      "terraform",
+      "go"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "PMP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Associate Developer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0002",
+    "years_experience": 10.6,
+    "skills": [
+      "docker",
+      "java",
+      "react",
+      "ci_cd",
+      "kubernetes",
+      "rust",
+      "typescript",
+      "go"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "AWS-SA",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0007",
+    "years_experience": 0.9,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0034",
+    "years_experience": 9.8,
+    "skills": [
+      "go",
+      "kubernetes",
+      "gcp",
+      "python",
+      "java",
+      "machine_learning",
+      "ci_cd",
+      "terraform"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CKA",
+      "PMP",
+      "CISSP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0033",
+    "years_experience": 8.1,
+    "skills": [
+      "docker",
+      "azure",
+      "machine_learning",
+      "data_engineering",
+      "java",
+      "typescript",
+      "go"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "PMP",
+      "CKA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0041",
+    "years_experience": 0.8,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0006",
+    "years_experience": 0.6,
+    "skills": [
+      "machine_learning"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0020",
+    "years_experience": 4.0,
+    "skills": [
+      "go",
+      "kubernetes",
+      "react",
+      "data_engineering",
+      "aws"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0026",
+    "years_experience": 3.7,
+    "skills": [
+      "kubernetes",
+      "terraform",
+      "python",
+      "aws",
+      "ci_cd"
+    ],
+    "education_level": "bachelor",
+    "certifications": [],
+    "prior_titles": [
+      "Coordinator",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0042",
+    "years_experience": 8.3,
+    "skills": [
+      "docker",
+      "sql",
+      "terraform",
+      "ci_cd",
+      "rust",
+      "gcp",
+      "java"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CKA",
+      "PMP",
+      "GCP-PCA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0029",
+    "years_experience": 9.2,
+    "skills": [
+      "ci_cd",
+      "react",
+      "python",
+      "data_engineering",
+      "machine_learning",
+      "rust",
+      "typescript"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0017",
+    "years_experience": 9.7,
+    "skills": [
+      "machine_learning",
+      "azure",
+      "ci_cd",
+      "go",
+      "sql",
+      "gcp",
+      "terraform"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "AWS-SA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0046",
+    "years_experience": 0.6,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0021",
+    "years_experience": 3.6,
+    "skills": [
+      "python",
+      "go",
+      "azure",
+      "gcp"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "CKA"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0014",
+    "years_experience": 12.6,
+    "skills": [
+      "react",
+      "machine_learning",
+      "terraform",
+      "kubernetes",
+      "aws",
+      "gcp",
+      "python",
+      "docker"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "GCP-PCA",
+      "AWS-SA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0040",
+    "years_experience": 9.6,
+    "skills": [
+      "docker",
+      "azure",
+      "sql",
+      "data_engineering",
+      "gcp",
+      "ci_cd",
+      "terraform",
+      "kubernetes"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "CISSP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0047",
+    "years_experience": 8.6,
+    "skills": [
+      "docker",
+      "go",
+      "python",
+      "data_engineering",
+      "typescript",
+      "ci_cd",
+      "react",
+      "kubernetes"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "PMP",
+      "CKA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0023",
+    "years_experience": 15.6,
+    "skills": [
+      "sql",
+      "rust",
+      "kubernetes",
+      "azure",
+      "python",
+      "gcp",
+      "typescript",
+      "aws",
+      "terraform"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "CKA",
+      "CISSP",
+      "PMP",
+      "GCP-PCA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0030",
+    "years_experience": 9.1,
+    "skills": [
+      "machine_learning",
+      "rust",
+      "sql",
+      "gcp",
+      "data_engineering",
+      "typescript"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA",
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0033",
+    "years_experience": 13.7,
+    "skills": [
+      "docker",
+      "sql",
+      "rust",
+      "ci_cd",
+      "aws",
+      "java",
+      "azure",
+      "terraform"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "AWS-SA",
+      "CKA",
+      "CISSP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0011",
+    "years_experience": 0.4,
+    "skills": [
+      "docker"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0032",
+    "years_experience": 8.4,
+    "skills": [
+      "go",
+      "rust",
+      "python",
+      "azure",
+      "aws",
+      "kubernetes",
+      "typescript",
+      "ci_cd"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CKA",
+      "AWS-SA",
+      "PMP",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0019",
+    "years_experience": 12.0,
+    "skills": [
+      "docker",
+      "python",
+      "kubernetes",
+      "data_engineering",
+      "sql",
+      "machine_learning",
+      "typescript"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "CISSP",
+      "AWS-SA",
+      "GCP-PCA",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0048",
+    "years_experience": 0.7,
+    "skills": [
+      "gcp"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0049",
+    "years_experience": 10.9,
+    "skills": [
+      "java",
+      "go",
+      "machine_learning",
+      "aws",
+      "data_engineering",
+      "terraform",
+      "gcp",
+      "sql"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "AWS-SA",
+      "CISSP",
+      "CKA",
+      "GCP-PCA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0025",
+    "years_experience": 15.9,
+    "skills": [
+      "python",
+      "machine_learning",
+      "react",
+      "data_engineering",
+      "terraform",
+      "typescript",
+      "aws",
+      "azure",
+      "sql",
+      "gcp"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "PMP",
+      "AWS-SA",
+      "CKA",
+      "CISSP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0004",
+    "years_experience": 10.0,
+    "skills": [
+      "terraform",
+      "aws",
+      "typescript",
+      "docker",
+      "machine_learning",
+      "react",
+      "python"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "AWS-SA",
+      "CKA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0001",
+    "years_experience": 10.2,
+    "skills": [
+      "ci_cd",
+      "terraform",
+      "java",
+      "aws",
+      "docker",
+      "python",
+      "gcp",
+      "typescript"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "CKA",
+      "AWS-SA",
+      "CISSP",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0013",
+    "years_experience": 0.9,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0017",
+    "years_experience": 17.6,
+    "skills": [
+      "sql",
+      "java",
+      "rust",
+      "terraform",
+      "data_engineering",
+      "azure",
+      "aws",
+      "typescript",
+      "kubernetes",
+      "go"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "AWS-SA",
+      "CISSP",
+      "CKA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0038",
+    "years_experience": 8.5,
+    "skills": [
+      "typescript",
+      "terraform",
+      "docker",
+      "gcp",
+      "sql",
+      "rust",
+      "aws"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CKA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0015",
+    "years_experience": 0.2,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0023",
+    "years_experience": 2.4,
+    "skills": [
+      "gcp",
+      "docker",
+      "aws"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "PMP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0029",
+    "years_experience": 15.5,
+    "skills": [
+      "ci_cd",
+      "machine_learning",
+      "azure",
+      "typescript",
+      "aws",
+      "go",
+      "python",
+      "data_engineering",
+      "kubernetes"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "GCP-PCA",
+      "CKA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0038",
+    "years_experience": 0.1,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0040",
+    "years_experience": 0.8,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0046",
+    "years_experience": 11.9,
+    "skills": [
+      "react",
+      "machine_learning",
+      "aws",
+      "kubernetes",
+      "python",
+      "java",
+      "azure"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "GCP-PCA",
+      "AWS-SA",
+      "PMP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0034",
+    "years_experience": 2.6,
+    "skills": [
+      "java",
+      "go",
+      "gcp"
+    ],
+    "education_level": "bachelor",
+    "certifications": [],
+    "prior_titles": [
+      "Analyst",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0044",
+    "years_experience": 2.8,
+    "skills": [
+      "go",
+      "docker",
+      "sql",
+      "react"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CKA"
+    ],
+    "prior_titles": [
+      "Associate Developer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0011",
+    "years_experience": 11.3,
+    "skills": [
+      "go",
+      "typescript",
+      "docker",
+      "azure",
+      "kubernetes",
+      "aws",
+      "python",
+      "machine_learning",
+      "gcp"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "CKA",
+      "PMP",
+      "CISSP",
+      "AWS-SA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0019",
+    "years_experience": 0.1,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0027",
+    "years_experience": 3.8,
+    "skills": [
+      "java",
+      "go",
+      "machine_learning",
+      "aws"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "GCP-PCA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0002",
+    "years_experience": 0.1,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0032",
+    "years_experience": 0.7,
+    "skills": [
+      "machine_learning"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0008",
+    "years_experience": 15.3,
+    "skills": [
+      "java",
+      "ci_cd",
+      "aws",
+      "gcp",
+      "machine_learning",
+      "sql",
+      "react",
+      "rust",
+      "kubernetes"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "CISSP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0037",
+    "years_experience": 12.4,
+    "skills": [
+      "azure",
+      "gcp",
+      "machine_learning",
+      "aws",
+      "rust",
+      "docker",
+      "go",
+      "react",
+      "terraform",
+      "data_engineering"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CKA",
+      "AWS-SA",
+      "GCP-PCA",
+      "CISSP",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0012",
+    "years_experience": 17.1,
+    "skills": [
+      "rust",
+      "typescript",
+      "ci_cd",
+      "azure",
+      "gcp",
+      "sql",
+      "java",
+      "react",
+      "data_engineering"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "PMP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0015",
+    "years_experience": 3.3,
+    "skills": [
+      "docker",
+      "react",
+      "rust",
+      "sql"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0031",
+    "years_experience": 0.9,
+    "skills": [
+      "data_engineering"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0024",
+    "years_experience": 0.9,
+    "skills": [
+      "typescript"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0017",
+    "years_experience": 0.8,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0015",
+    "years_experience": 12.0,
+    "skills": [
+      "rust",
+      "python",
+      "kubernetes",
+      "react",
+      "sql",
+      "terraform",
+      "java",
+      "docker",
+      "typescript"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "AWS-SA",
+      "CKA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0013",
+    "years_experience": 2.8,
+    "skills": [
+      "gcp",
+      "aws",
+      "docker",
+      "rust",
+      "java"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Associate Developer",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0043",
+    "years_experience": 4.6,
+    "skills": [
+      "docker",
+      "kubernetes",
+      "terraform",
+      "azure",
+      "data_engineering"
+    ],
+    "education_level": "associate",
+    "certifications": [],
+    "prior_titles": [
+      "Analyst",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0031",
+    "years_experience": 4.7,
+    "skills": [
+      "kubernetes",
+      "react",
+      "sql"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "PMP"
+    ],
+    "prior_titles": [
+      "Associate Developer",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0018",
+    "years_experience": 0.7,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0003",
+    "years_experience": 0.1,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0018",
+    "years_experience": 17.4,
+    "skills": [
+      "ci_cd",
+      "typescript",
+      "go",
+      "docker",
+      "react",
+      "sql",
+      "data_engineering",
+      "aws"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "GCP-PCA",
+      "AWS-SA",
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0016",
+    "years_experience": 4.9,
+    "skills": [
+      "sql",
+      "kubernetes",
+      "terraform",
+      "ci_cd"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0047",
+    "years_experience": 3.1,
+    "skills": [
+      "docker",
+      "azure",
+      "terraform",
+      "react",
+      "gcp"
+    ],
+    "education_level": "bachelor",
+    "certifications": [],
+    "prior_titles": [
+      "Coordinator",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0004",
+    "years_experience": 14.9,
+    "skills": [
+      "sql",
+      "ci_cd",
+      "docker",
+      "machine_learning",
+      "kubernetes",
+      "react",
+      "azure",
+      "aws",
+      "python",
+      "typescript"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "AWS-SA",
+      "PMP",
+      "CKA",
+      "GCP-PCA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0043",
+    "years_experience": 7.9,
+    "skills": [
+      "data_engineering",
+      "python",
+      "kubernetes",
+      "go",
+      "docker",
+      "terraform"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "CISSP",
+      "GCP-PCA",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0021",
+    "years_experience": 18.0,
+    "skills": [
+      "gcp",
+      "ci_cd",
+      "python",
+      "go",
+      "docker",
+      "java",
+      "azure",
+      "typescript"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "GCP-PCA",
+      "PMP",
+      "CKA",
+      "CISSP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0009",
+    "years_experience": 9.8,
+    "skills": [
+      "kubernetes",
+      "azure",
+      "go",
+      "gcp",
+      "typescript",
+      "rust"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0026",
+    "years_experience": 0.6,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0035",
+    "years_experience": 3.7,
+    "skills": [
+      "machine_learning",
+      "terraform",
+      "aws",
+      "go"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Associate Developer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0050",
+    "years_experience": 9.0,
+    "skills": [
+      "docker",
+      "azure",
+      "ci_cd",
+      "react",
+      "rust",
+      "terraform",
+      "typescript"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "PMP",
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0010",
+    "years_experience": 17.3,
+    "skills": [
+      "python",
+      "typescript",
+      "react",
+      "sql",
+      "azure",
+      "docker",
+      "kubernetes",
+      "gcp",
+      "go",
+      "java"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "CKA",
+      "GCP-PCA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0002",
+    "years_experience": 9.6,
+    "skills": [
+      "java",
+      "machine_learning",
+      "aws",
+      "react",
+      "sql",
+      "docker"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "GCP-PCA",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0042",
+    "years_experience": 4.6,
+    "skills": [
+      "aws",
+      "typescript",
+      "data_engineering",
+      "kubernetes"
+    ],
+    "education_level": "bachelor",
+    "certifications": [],
+    "prior_titles": [
+      "Associate Developer",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0041",
+    "years_experience": 3.0,
+    "skills": [
+      "azure",
+      "react",
+      "go",
+      "kubernetes",
+      "typescript"
+    ],
+    "education_level": "bachelor",
+    "certifications": [],
+    "prior_titles": [
+      "Associate Developer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0025",
+    "years_experience": 2.4,
+    "skills": [
+      "azure",
+      "ci_cd",
+      "gcp",
+      "data_engineering",
+      "go"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "CISSP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0049",
+    "years_experience": 2.8,
+    "skills": [
+      "azure",
+      "data_engineering",
+      "kubernetes",
+      "go",
+      "gcp"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0037",
+    "years_experience": 0.1,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0026",
+    "years_experience": 8.5,
+    "skills": [
+      "kubernetes",
+      "go",
+      "gcp",
+      "ci_cd",
+      "terraform",
+      "azure",
+      "sql",
+      "aws"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0022",
+    "years_experience": 10.2,
+    "skills": [
+      "python",
+      "rust",
+      "sql",
+      "ci_cd",
+      "kubernetes",
+      "gcp",
+      "data_engineering",
+      "react"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "GCP-PCA",
+      "CKA",
+      "AWS-SA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0023",
+    "years_experience": 0.4,
+    "skills": [
+      "machine_learning"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0017",
+    "years_experience": 4.4,
+    "skills": [
+      "python",
+      "data_engineering",
+      "terraform",
+      "azure",
+      "sql"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0036",
+    "years_experience": 18.6,
+    "skills": [
+      "sql",
+      "gcp",
+      "ci_cd",
+      "aws",
+      "java",
+      "azure",
+      "terraform",
+      "go"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "PMP",
+      "CKA",
+      "CISSP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0003",
+    "years_experience": 11.5,
+    "skills": [
+      "rust",
+      "terraform",
+      "python",
+      "aws",
+      "machine_learning",
+      "java",
+      "sql"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "PMP",
+      "CISSP",
+      "CKA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0008",
+    "years_experience": 9.7,
+    "skills": [
+      "python",
+      "terraform",
+      "ci_cd",
+      "kubernetes",
+      "go",
+      "azure"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CKA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0023",
+    "years_experience": 9.3,
+    "skills": [
+      "docker",
+      "react",
+      "azure",
+      "go",
+      "machine_learning",
+      "terraform",
+      "rust",
+      "sql"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "CISSP",
+      "PMP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0004",
+    "years_experience": 0.8,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0035",
+    "years_experience": 18.9,
+    "skills": [
+      "python",
+      "react",
+      "sql",
+      "java",
+      "docker",
+      "machine_learning",
+      "terraform",
+      "go",
+      "aws",
+      "typescript"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "AWS-SA",
+      "PMP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0009",
+    "years_experience": 0.6,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0003",
+    "years_experience": 4.7,
+    "skills": [
+      "docker",
+      "kubernetes",
+      "gcp"
+    ],
+    "education_level": "associate",
+    "certifications": [],
+    "prior_titles": [
+      "Analyst",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0013",
+    "years_experience": 12.1,
+    "skills": [
+      "machine_learning",
+      "aws",
+      "go",
+      "gcp",
+      "sql",
+      "terraform",
+      "typescript",
+      "data_engineering"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "PMP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0032",
+    "years_experience": 4.1,
+    "skills": [
+      "aws",
+      "go",
+      "kubernetes",
+      "gcp",
+      "typescript"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "AWS-SA",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Associate Developer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0007",
+    "years_experience": 4.3,
+    "skills": [
+      "azure",
+      "react",
+      "aws",
+      "ci_cd"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "PMP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0031",
+    "years_experience": 7.3,
+    "skills": [
+      "gcp",
+      "rust",
+      "kubernetes",
+      "sql",
+      "java",
+      "data_engineering",
+      "ci_cd",
+      "python"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0005",
+    "years_experience": 19.2,
+    "skills": [
+      "go",
+      "docker",
+      "sql",
+      "data_engineering",
+      "java",
+      "python",
+      "rust",
+      "typescript"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "CKA",
+      "PMP",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0024",
+    "years_experience": 7.4,
+    "skills": [
+      "rust",
+      "python",
+      "gcp",
+      "typescript",
+      "data_engineering",
+      "docker",
+      "azure"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "CKA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0022",
+    "years_experience": 9.8,
+    "skills": [
+      "machine_learning",
+      "azure",
+      "ci_cd",
+      "sql",
+      "gcp",
+      "data_engineering",
+      "aws"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "PMP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0039",
+    "years_experience": 9.3,
+    "skills": [
+      "kubernetes",
+      "gcp",
+      "machine_learning",
+      "data_engineering",
+      "docker",
+      "terraform",
+      "react",
+      "typescript"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0048",
+    "years_experience": 9.6,
+    "skills": [
+      "rust",
+      "gcp",
+      "python",
+      "go",
+      "aws",
+      "data_engineering",
+      "sql"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA",
+      "CISSP",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0014",
+    "years_experience": 2.9,
+    "skills": [
+      "gcp",
+      "rust",
+      "go",
+      "machine_learning"
+    ],
+    "education_level": "associate",
+    "certifications": [],
+    "prior_titles": [
+      "Associate Developer",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0029",
+    "years_experience": 3.7,
+    "skills": [
+      "aws",
+      "python",
+      "rust",
+      "gcp"
+    ],
+    "education_level": "associate",
+    "certifications": [],
+    "prior_titles": [
+      "Coordinator",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0020",
+    "years_experience": 9.8,
+    "skills": [
+      "kubernetes",
+      "go",
+      "azure",
+      "data_engineering",
+      "gcp",
+      "react",
+      "python",
+      "aws"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CKA",
+      "CISSP",
+      "AWS-SA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0048",
+    "years_experience": 2.7,
+    "skills": [
+      "go",
+      "ci_cd",
+      "machine_learning",
+      "python"
+    ],
+    "education_level": "bachelor",
+    "certifications": [],
+    "prior_titles": [
+      "Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0025",
+    "years_experience": 9.5,
+    "skills": [
+      "machine_learning",
+      "python",
+      "data_engineering",
+      "typescript",
+      "react",
+      "terraform",
+      "gcp"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "AWS-SA",
+      "CKA",
+      "PMP",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0014",
+    "years_experience": 9.1,
+    "skills": [
+      "azure",
+      "machine_learning",
+      "java",
+      "gcp",
+      "kubernetes",
+      "aws",
+      "sql",
+      "go"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0050",
+    "years_experience": 3.6,
+    "skills": [
+      "data_engineering",
+      "go",
+      "docker"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "AWS-SA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Associate Developer",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0037",
+    "years_experience": 3.5,
+    "skills": [
+      "rust",
+      "react",
+      "sql",
+      "kubernetes",
+      "go"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0040",
+    "years_experience": 10.3,
+    "skills": [
+      "react",
+      "docker",
+      "rust",
+      "sql",
+      "data_engineering",
+      "terraform",
+      "azure",
+      "python",
+      "aws",
+      "typescript"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "AWS-SA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0025",
+    "years_experience": 0.7,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0001",
+    "years_experience": 10.0,
+    "skills": [
+      "aws",
+      "docker",
+      "terraform",
+      "typescript",
+      "azure",
+      "sql",
+      "data_engineering",
+      "java"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CKA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0047",
+    "years_experience": 0.2,
+    "skills": [
+      "java"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0039",
+    "years_experience": 0.6,
+    "skills": [
+      "data_engineering"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0009",
+    "years_experience": 18.5,
+    "skills": [
+      "azure",
+      "rust",
+      "java",
+      "gcp",
+      "sql",
+      "machine_learning",
+      "go",
+      "typescript"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "GCP-PCA",
+      "CISSP",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0022",
+    "years_experience": 0.2,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0027",
+    "years_experience": 14.9,
+    "skills": [
+      "typescript",
+      "ci_cd",
+      "machine_learning",
+      "data_engineering",
+      "gcp",
+      "aws",
+      "go",
+      "rust",
+      "terraform"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "PMP",
+      "AWS-SA",
+      "CKA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0021",
+    "years_experience": 0.1,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0049",
+    "years_experience": 0.4,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0027",
+    "years_experience": 0.2,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0015",
+    "years_experience": 8.8,
+    "skills": [
+      "terraform",
+      "docker",
+      "aws",
+      "machine_learning",
+      "kubernetes",
+      "data_engineering",
+      "rust"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0014",
+    "years_experience": 1.0,
+    "skills": [
+      "aws"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0037",
+    "years_experience": 9.4,
+    "skills": [
+      "java",
+      "docker",
+      "gcp",
+      "react",
+      "data_engineering",
+      "typescript"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0045",
+    "years_experience": 0.4,
+    "skills": [
+      "sql"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0016",
+    "years_experience": 13.6,
+    "skills": [
+      "go",
+      "docker",
+      "kubernetes",
+      "python",
+      "rust",
+      "ci_cd",
+      "typescript",
+      "java",
+      "gcp"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "AWS-SA",
+      "PMP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0013",
+    "years_experience": 9.2,
+    "skills": [
+      "kubernetes",
+      "react",
+      "docker",
+      "terraform",
+      "java",
+      "ci_cd",
+      "typescript",
+      "machine_learning"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0002",
+    "years_experience": 2.3,
+    "skills": [
+      "ci_cd",
+      "react",
+      "data_engineering",
+      "python"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0047",
+    "years_experience": 16.8,
+    "skills": [
+      "go",
+      "rust",
+      "java",
+      "sql",
+      "typescript",
+      "machine_learning",
+      "python",
+      "react",
+      "aws"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "GCP-PCA",
+      "AWS-SA",
+      "CKA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0021",
+    "years_experience": 9.4,
+    "skills": [
+      "docker",
+      "terraform",
+      "go",
+      "aws",
+      "gcp",
+      "rust",
+      "ci_cd",
+      "python"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CKA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Associate Developer",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0046",
+    "years_experience": 7.7,
+    "skills": [
+      "python",
+      "data_engineering",
+      "docker",
+      "ci_cd",
+      "kubernetes",
+      "react",
+      "typescript",
+      "sql"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CISSP",
+      "PMP",
+      "CKA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0038",
+    "years_experience": 17.0,
+    "skills": [
+      "kubernetes",
+      "gcp",
+      "docker",
+      "java",
+      "ci_cd",
+      "terraform",
+      "machine_learning"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "GCP-PCA",
+      "AWS-SA",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0039",
+    "years_experience": 4.7,
+    "skills": [
+      "docker",
+      "terraform",
+      "rust",
+      "python"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0009",
+    "years_experience": 3.0,
+    "skills": [
+      "data_engineering",
+      "terraform",
+      "ci_cd",
+      "kubernetes"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "CKA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0035",
+    "years_experience": 0.1,
+    "skills": [
+      "ci_cd"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0029",
+    "years_experience": 0.4,
+    "skills": [
+      "go"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0033",
+    "years_experience": 0.6,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0039",
+    "years_experience": 10.9,
+    "skills": [
+      "terraform",
+      "azure",
+      "aws",
+      "python",
+      "machine_learning",
+      "sql",
+      "docker"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "CISSP",
+      "PMP",
+      "CKA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0036",
+    "years_experience": 0.5,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0024",
+    "years_experience": 18.7,
+    "skills": [
+      "typescript",
+      "data_engineering",
+      "docker",
+      "go",
+      "sql",
+      "rust",
+      "machine_learning"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "GCP-PCA",
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0011",
+    "years_experience": 4.0,
+    "skills": [
+      "rust",
+      "kubernetes",
+      "aws",
+      "data_engineering"
+    ],
+    "education_level": "bachelor",
+    "certifications": [],
+    "prior_titles": [
+      "Coordinator",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0030",
+    "years_experience": 0.7,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0046",
+    "years_experience": 3.5,
+    "skills": [
+      "machine_learning",
+      "rust",
+      "gcp",
+      "go"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "PMP"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0041",
+    "years_experience": 19.1,
+    "skills": [
+      "react",
+      "terraform",
+      "gcp",
+      "typescript",
+      "python",
+      "machine_learning",
+      "data_engineering",
+      "rust",
+      "sql",
+      "java"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "CISSP",
+      "CKA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0028",
+    "years_experience": 0.6,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0042",
+    "years_experience": 0.2,
+    "skills": [
+      "python"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0044",
+    "years_experience": 17.9,
+    "skills": [
+      "typescript",
+      "sql",
+      "machine_learning",
+      "go",
+      "python",
+      "java",
+      "docker"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "GCP-PCA",
+      "CKA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0008",
+    "years_experience": 0.6,
+    "skills": [
+      "gcp"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0036",
+    "years_experience": 3.9,
+    "skills": [
+      "rust",
+      "sql",
+      "gcp",
+      "docker",
+      "java"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "PMP"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0040",
+    "years_experience": 4.6,
+    "skills": [
+      "aws",
+      "java",
+      "sql",
+      "ci_cd"
+    ],
+    "education_level": "bachelor",
+    "certifications": [],
+    "prior_titles": [
+      "Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0020",
+    "years_experience": 15.1,
+    "skills": [
+      "react",
+      "rust",
+      "azure",
+      "ci_cd",
+      "sql",
+      "typescript",
+      "machine_learning"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "AWS-SA",
+      "GCP-PCA",
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0041",
+    "years_experience": 9.3,
+    "skills": [
+      "aws",
+      "data_engineering",
+      "sql",
+      "typescript",
+      "azure",
+      "kubernetes",
+      "ci_cd",
+      "python"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA",
+      "CKA",
+      "AWS-SA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0048",
+    "years_experience": 14.1,
+    "skills": [
+      "kubernetes",
+      "java",
+      "ci_cd",
+      "machine_learning",
+      "sql",
+      "data_engineering",
+      "typescript"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "CISSP",
+      "PMP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0032",
+    "years_experience": 11.8,
+    "skills": [
+      "typescript",
+      "react",
+      "java",
+      "terraform",
+      "go",
+      "python",
+      "docker",
+      "aws"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "AWS-SA",
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0024",
+    "years_experience": 4.7,
+    "skills": [
+      "python",
+      "ci_cd",
+      "sql",
+      "typescript",
+      "kubernetes"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0036",
+    "years_experience": 8.2,
+    "skills": [
+      "aws",
+      "data_engineering",
+      "typescript",
+      "terraform",
+      "python",
+      "java",
+      "machine_learning"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "CISSP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0027",
+    "years_experience": 9.7,
+    "skills": [
+      "sql",
+      "python",
+      "machine_learning",
+      "rust",
+      "ci_cd",
+      "azure"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "PMP",
+      "CKA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0028",
+    "years_experience": 11.7,
+    "skills": [
+      "go",
+      "gcp",
+      "sql",
+      "machine_learning",
+      "docker",
+      "data_engineering",
+      "python",
+      "aws",
+      "azure",
+      "java"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "PMP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0011",
+    "years_experience": 9.6,
+    "skills": [
+      "aws",
+      "rust",
+      "terraform",
+      "machine_learning",
+      "docker",
+      "sql",
+      "ci_cd",
+      "gcp"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "AWS-SA",
+      "CKA",
+      "PMP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0007",
+    "years_experience": 9.9,
+    "skills": [
+      "docker",
+      "sql",
+      "java",
+      "python",
+      "rust",
+      "kubernetes",
+      "data_engineering",
+      "aws"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "CISSP",
+      "GCP-PCA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0019",
+    "years_experience": 3.4,
+    "skills": [
+      "data_engineering",
+      "docker",
+      "react",
+      "typescript",
+      "azure"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "AWS-SA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0004",
+    "years_experience": 3.6,
+    "skills": [
+      "data_engineering",
+      "terraform",
+      "gcp",
+      "azure"
+    ],
+    "education_level": "bachelor",
+    "certifications": [],
+    "prior_titles": [
+      "Engineer",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0042",
+    "years_experience": 10.2,
+    "skills": [
+      "azure",
+      "machine_learning",
+      "java",
+      "kubernetes",
+      "docker",
+      "go",
+      "aws",
+      "react"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "AWS-SA",
+      "GCP-PCA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0019",
+    "years_experience": 8.7,
+    "skills": [
+      "docker",
+      "terraform",
+      "ci_cd",
+      "go",
+      "azure",
+      "data_engineering",
+      "java"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CKA",
+      "AWS-SA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0010",
+    "years_experience": 4.6,
+    "skills": [
+      "ci_cd",
+      "typescript",
+      "python",
+      "go",
+      "java"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0034",
+    "years_experience": 1.0,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0020",
+    "years_experience": 0.9,
+    "skills": [
+      "java"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0044",
+    "years_experience": 9.5,
+    "skills": [
+      "rust",
+      "go",
+      "data_engineering",
+      "typescript",
+      "terraform",
+      "java"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "CKA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0007",
+    "years_experience": 15.9,
+    "skills": [
+      "go",
+      "aws",
+      "data_engineering",
+      "machine_learning",
+      "ci_cd",
+      "kubernetes",
+      "typescript",
+      "python",
+      "sql"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "AWS-SA",
+      "PMP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0012",
+    "years_experience": 0.1,
+    "skills": [],
+    "education_level": "high_school",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0031",
+    "years_experience": 18.4,
+    "skills": [
+      "react",
+      "kubernetes",
+      "azure",
+      "sql",
+      "java",
+      "docker",
+      "aws",
+      "ci_cd",
+      "python",
+      "terraform"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "CKA",
+      "CISSP",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0050",
+    "years_experience": 0.6,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0049",
+    "years_experience": 8.4,
+    "skills": [
+      "ci_cd",
+      "azure",
+      "typescript",
+      "go",
+      "python",
+      "rust",
+      "java",
+      "gcp"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "CISSP"
+    ],
+    "prior_titles": [
+      "Associate Developer",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0001",
+    "years_experience": 0.3,
+    "skills": [
+      "data_engineering"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0005",
+    "years_experience": 8.0,
+    "skills": [
+      "sql",
+      "go",
+      "python",
+      "aws",
+      "react",
+      "typescript",
+      "data_engineering",
+      "docker"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "CISSP",
+      "AWS-SA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0038",
+    "years_experience": 4.1,
+    "skills": [
+      "react",
+      "machine_learning",
+      "azure",
+      "kubernetes"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CKA"
+    ],
+    "prior_titles": [
+      "Associate Developer",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0026",
+    "years_experience": 10.7,
+    "skills": [
+      "gcp",
+      "machine_learning",
+      "go",
+      "ci_cd",
+      "aws",
+      "data_engineering",
+      "typescript",
+      "rust",
+      "sql"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "CISSP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0018",
+    "years_experience": 4.1,
+    "skills": [
+      "java",
+      "aws",
+      "azure",
+      "data_engineering",
+      "docker"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "PMP"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0001",
+    "years_experience": 4.8,
+    "skills": [
+      "typescript",
+      "react",
+      "kubernetes",
+      "terraform",
+      "aws"
+    ],
+    "education_level": "associate",
+    "certifications": [],
+    "prior_titles": [
+      "Engineer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0045",
+    "years_experience": 9.9,
+    "skills": [
+      "java",
+      "go",
+      "sql",
+      "aws",
+      "ci_cd",
+      "gcp",
+      "kubernetes"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "PMP",
+      "CISSP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Engineering Manager"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0045",
+    "years_experience": 17.7,
+    "skills": [
+      "terraform",
+      "sql",
+      "java",
+      "go",
+      "machine_learning",
+      "data_engineering",
+      "gcp",
+      "kubernetes",
+      "typescript",
+      "python"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "AWS-SA",
+      "CISSP",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0030",
+    "years_experience": 13.3,
+    "skills": [
+      "ci_cd",
+      "java",
+      "terraform",
+      "typescript",
+      "azure",
+      "rust",
+      "docker",
+      "data_engineering"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "PMP",
+      "AWS-SA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0035",
+    "years_experience": 9.3,
+    "skills": [
+      "docker",
+      "ci_cd",
+      "python",
+      "go",
+      "machine_learning",
+      "java",
+      "rust",
+      "typescript"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CKA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0033",
+    "years_experience": 3.0,
+    "skills": [
+      "react",
+      "typescript",
+      "kubernetes",
+      "sql",
+      "machine_learning"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CKA"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0045",
+    "years_experience": 4.7,
+    "skills": [
+      "kubernetes",
+      "terraform",
+      "aws"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CKA",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0018",
+    "years_experience": 9.5,
+    "skills": [
+      "go",
+      "rust",
+      "react",
+      "machine_learning",
+      "kubernetes",
+      "gcp"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "PMP",
+      "CKA",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0043",
+    "years_experience": 0.6,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0034",
+    "years_experience": 14.5,
+    "skills": [
+      "gcp",
+      "java",
+      "aws",
+      "rust",
+      "machine_learning",
+      "react",
+      "python",
+      "ci_cd",
+      "sql"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "AWS-SA",
+      "CKA",
+      "CISSP",
+      "PMP",
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0012",
+    "years_experience": 2.3,
+    "skills": [
+      "react",
+      "terraform",
+      "typescript",
+      "docker",
+      "ci_cd"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0003",
+    "years_experience": 9.0,
+    "skills": [
+      "azure",
+      "python",
+      "react",
+      "typescript",
+      "docker",
+      "ci_cd",
+      "machine_learning"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA",
+      "PMP",
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0043",
+    "years_experience": 10.8,
+    "skills": [
+      "azure",
+      "go",
+      "ci_cd",
+      "machine_learning",
+      "react",
+      "terraform",
+      "data_engineering",
+      "rust",
+      "docker"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "GCP-PCA",
+      "PMP",
+      "CKA",
+      "CISSP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0016",
+    "years_experience": 0.2,
+    "skills": [
+      "data_engineering"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0028",
+    "years_experience": 9.6,
+    "skills": [
+      "ci_cd",
+      "docker",
+      "rust",
+      "kubernetes",
+      "go",
+      "terraform",
+      "aws",
+      "sql"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Lead Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0010",
+    "years_experience": 7.7,
+    "skills": [
+      "terraform",
+      "react",
+      "data_engineering",
+      "gcp",
+      "rust",
+      "machine_learning",
+      "kubernetes",
+      "python"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CISSP",
+      "AWS-SA",
+      "GCP-PCA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Senior Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0030",
+    "years_experience": 3.5,
+    "skills": [
+      "java",
+      "azure",
+      "ci_cd",
+      "react"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "CKA"
+    ],
+    "prior_titles": [
+      "Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0006",
+    "years_experience": 2.1,
+    "skills": [
+      "gcp",
+      "python",
+      "data_engineering",
+      "azure",
+      "rust"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "GCP-PCA"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Coordinator"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0010",
+    "years_experience": 0.9,
+    "skills": [],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0005",
+    "years_experience": 2.2,
+    "skills": [
+      "azure",
+      "python",
+      "aws",
+      "rust",
+      "java"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Associate Developer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-BORDERLINE-0028",
+    "years_experience": 2.7,
+    "skills": [
+      "ci_cd",
+      "kubernetes",
+      "react"
+    ],
+    "education_level": "associate",
+    "certifications": [
+      "CKA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Coordinator",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "borderline",
+    "_expected_confidence_zone": "LOW"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0016",
+    "years_experience": 9.8,
+    "skills": [
+      "gcp",
+      "java",
+      "sql",
+      "typescript",
+      "rust",
+      "react",
+      "machine_learning",
+      "python"
+    ],
+    "education_level": "bachelor",
+    "certifications": [
+      "AWS-SA",
+      "CKA",
+      "GCP-PCA",
+      "PMP"
+    ],
+    "prior_titles": [
+      "Analyst",
+      "Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0050",
+    "years_experience": 14.7,
+    "skills": [
+      "react",
+      "azure",
+      "ci_cd",
+      "python",
+      "kubernetes",
+      "data_engineering",
+      "go",
+      "docker",
+      "typescript"
+    ],
+    "education_level": "phd",
+    "certifications": [
+      "AWS-SA",
+      "PMP",
+      "GCP-PCA",
+      "CISSP",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Engineering Manager",
+      "Staff Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-UNSUITABLE-0044",
+    "years_experience": 0.6,
+    "skills": [
+      "data_engineering"
+    ],
+    "education_level": "none",
+    "certifications": [],
+    "prior_titles": [],
+    "notice_period_days": null,
+    "portfolio_url_present": false,
+    "_expected_category": "unsuitable",
+    "_expected_confidence_zone": "HIGH"
+  },
+  {
+    "candidate_ref": "SYN-AVERAGE-0006",
+    "years_experience": 8.6,
+    "skills": [
+      "kubernetes",
+      "gcp",
+      "typescript",
+      "react",
+      "rust",
+      "java",
+      "data_engineering",
+      "sql"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "CISSP",
+      "AWS-SA",
+      "GCP-PCA",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Lead Engineer",
+      "Analyst"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "average",
+    "_expected_confidence_zone": "MODERATE"
+  },
+  {
+    "candidate_ref": "SYN-STRONG-0006",
+    "years_experience": 13.2,
+    "skills": [
+      "ci_cd",
+      "sql",
+      "docker",
+      "rust",
+      "python",
+      "typescript",
+      "azure",
+      "react",
+      "kubernetes"
+    ],
+    "education_level": "master",
+    "certifications": [
+      "PMP",
+      "AWS-SA",
+      "GCP-PCA",
+      "CKA"
+    ],
+    "prior_titles": [
+      "Staff Engineer",
+      "Senior Engineer"
+    ],
+    "notice_period_days": null,
+    "portfolio_url_present": true,
+    "_expected_category": "strong",
+    "_expected_confidence_zone": "HIGH"
+  }
+]

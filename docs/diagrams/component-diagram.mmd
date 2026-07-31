@@ -1,0 +1,39 @@
+%% CAAP Reference — Component Diagram
+%% Shows all pipeline modules and their relationships, annotated with the
+%% Acc sub-property each module is primarily responsible for.
+graph TD
+    Input[Resume Input] --> FeatureX[Feature Extraction Service]
+    FeatureX --> DecisionEngine["Decision Engine<br/>(versioned, pluggable — ADR-004)"]
+    DecisionEngine --> ConfidenceEngine[Confidence Engine]
+    ConfidenceEngine --> ThresholdEngine["Threshold Engine<br/>(Acc.4 gate — ADR-003)"]
+
+    ThresholdEngine -->|"confidence < floor"| Escalation["Human Escalation Service<br/>(Acc.4)"]
+    ThresholdEngine -->|"confidence >= floor"| Explanation["Explanation Generator<br/>(Acc.2 — ADR-002)"]
+
+    Escalation --> Logger
+    Explanation --> Logger["Decision Logger<br/>(Acc.1, immutable — ADR-001)"]
+
+    Logger --> AuditDB[(Audit Database<br/>append-only)]
+    Logger --> Response[Final Response<br/>+ accountability record]
+
+    AuditAPI["Audit Reconstruction API<br/>(Acc.1)"] --> AuditDB
+    ContestAPI["Contestability API<br/>(Acc.3)"] --> AuditDB
+    ContestAPI -.->|references| Logger
+
+    MetricsSvc["CAAP Metrics Service<br/>(Acc.1–Acc.4)"] --> AuditDB
+    MetricsSvc --> ContestAPI
+
+    Dashboard[React Dashboard] --> AuditAPI
+    Dashboard --> ContestAPI
+    Dashboard --> MetricsSvc
+
+    classDef acc1 fill:#e6f2ff,stroke:#1a73e8;
+    classDef acc2 fill:#e9f9ee,stroke:#1e8e3e;
+    classDef acc3 fill:#fff4e5,stroke:#e37400;
+    classDef acc4 fill:#fdecea,stroke:#d93025;
+
+    class Logger,AuditAPI,AuditDB acc1
+    class Explanation acc2
+    class ContestAPI acc3
+    class ThresholdEngine,Escalation acc4
+    class MetricsSvc acc1

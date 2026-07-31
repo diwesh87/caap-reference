@@ -1,0 +1,26 @@
+%% CAAP Reference — Decision Flow
+%% Confidence zones, routing, and permitted outputs. Note the LOW zone has
+%% exactly one exit: HUMAN_REVIEW. There is no code path to HIRE/REJECT from it.
+flowchart TD
+    Start([Confidence score c produced]) --> Check{"Which zone?"}
+
+    Check -->|"c > 0.85 (HIGH)"| High[HIGH zone]
+    Check -->|"0.65 <= c <= 0.85 (MODERATE)"| Mod[MODERATE zone]
+    Check -->|"c < 0.65 (LOW)"| Low[LOW zone]
+
+    High --> HighPath["Autonomous decision permitted<br/>Explanation generated at decision time"]
+    HighPath --> HighOut{{"decision_output =<br/>HIRE or REJECT"}}
+
+    Mod --> ModPath["Decision flagged<br/>Human review RECOMMENDED within SLA<br/>Explanation generated at decision time"]
+    ModPath --> ModOut{{"decision_output =<br/>HIRE or REJECT<br/>(flagged for review)"}}
+
+    Low --> LowPath["NO autonomous decision permitted<br/>Mandatory escalation — no exceptions (Acc.4)"]
+    LowPath --> LowOut{{"decision_output =<br/>HUMAN_REVIEW_REQUIRED<br/>(ONLY possible output)"}}
+
+    HighOut --> Log[Decision Logger — Acc.1]
+    ModOut --> Log
+    LowOut --> Log
+
+    style LowOut fill:#fdecea,stroke:#d93025,stroke-width:2px
+    style LowPath fill:#fdecea,stroke:#d93025
+    style Low fill:#fdecea,stroke:#d93025

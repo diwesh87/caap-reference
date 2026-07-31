@@ -1,0 +1,55 @@
+%% CAAP Reference — Sequence Diagram
+%% Resume input to final response, showing the full accountability record
+%% assembled along the way.
+sequenceDiagram
+    actor Client
+    participant API as Decisions API
+    participant FX as Feature Extraction
+    participant DE as Decision Engine
+    participant CE as Confidence Engine
+    participant TE as Threshold Engine
+    participant ESC as Escalation Service
+    participant EXP as Explanation Generator
+    participant LOG as Decision Logger
+    participant DB as Audit DB (append-only)
+
+    Client->>API: POST /decisions (resume JSON)
+    API->>FX: extract(resume)
+    FX-->>API: FeatureSet
+    API->>DE: decide(features)
+    DE-->>API: EngineOutput(label, raw_confidence, feature_trace, model_id, model_version)
+    API->>CE: calibrate(raw_confidence)
+    CE-->>API: confidence_score
+    API->>TE: classify(confidence_score, thresholds)
+    TE-->>API: zone (HIGH | MODERATE | LOW)
+
+    alt zone == LOW
+        API->>ESC: escalate(decision_id, confidence_score, threshold_low, reason)
+        ESC-->>API: decision_output = HUMAN_REVIEW_REQUIRED
+    else zone == HIGH or MODERATE
+        API->>EXP: generate(features, feature_trace, label)
+        Note over EXP: Runs in the SAME call as the decision (Acc.2 — ADR-002)
+        EXP-->>API: ExplanationRecord
+        API->>API: decision_output = label (HIRE | REJECT)
+    end
+
+    API->>LOG: append(decision_record, explanation_record)
+    Note over LOG,DB: Append-only. No UPDATE/DELETE permitted (Acc.1 — ADR-001)
+    LOG->>DB: INSERT decisions, explanations
+    DB-->>LOG: ack
+
+    API-->>Client: 201 { decision, explanation, confidence_zone }
+
+    opt Later — affected party contests
+        Client->>API: POST /appeal { decision_id, reason }
+        API->>DB: INSERT appeal (status=OPEN, SLA clock starts)
+        DB-->>API: appeal_id, expected_response_by
+        API-->>Client: 201 { appeal_id, expected_response_by }
+    end
+
+    opt Later — anyone audits
+        Client->>API: GET /audit/{decision_id}
+        API->>DB: SELECT decision, explanation, appeals WHERE decision_id
+        DB-->>API: full record set
+        API-->>Client: 200 full reconstruction (Acc.1)
+    end
