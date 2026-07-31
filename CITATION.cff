@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: "CAAP Reference Implementation"
+message: "If you use this software, please cite both the software and the accompanying paper."
+type: software
+authors:
+  - family-names: Saxena
+    given-names: Diwesh
+    affiliation: "Noble House Consulting & OEAT — One Eighty Aamoksh Technologies"
+    website: "https://diweshsaxena.com"
+repository-code: "https://github.com/diweshsaxena/caap-reference"
+abstract: >
+  Open-source reference implementation of the CAAP Framework — a CAP-inspired
+  architectural framework for accountable AI systems in high-stakes decision
+  environments. Demonstrates how an AI decision system can satisfy Acc.1
+  (Traceability), Acc.2 (Explainability), Acc.3 (Contestability), and Acc.4
+  (Uncertainty Honesty) as defined in the accompanying paper.
+keywords:
+  - AI accountability
+  - CAP theorem
+  - CAAP framework
+  - responsible AI
+  - explainable AI
+  - HRTech
+  - architectural framework
+  - human-in-the-loop
+license: MIT
+version: "0.1.0"
+date-released: "2025-07-31"
+
+references:
+  - type: article
+    title: "CAAP: Extending CAP-Inspired Architectural Reasoning to Accountable AI"
+    authors:
+      - family-names: Saxena
+        given-names: Diwesh
+    year: 2025
+    publisher:
+      name: Zenodo
+    doi: "ZENODO_DOI_PLACEHOLDER"
+    url: "https://doi.org/ZENODO_DOI_PLACEHOLDER"
